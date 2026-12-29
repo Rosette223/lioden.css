@@ -58,11 +58,6 @@ background: url('https://cdn.imgchest.com/files/d6200d146f6d.jpg') center center
 background-size: cover;
 color: #db5d36; } }
 
-@media screen and (max-width: 600px){
-body {
-background: #HEX;
-background-size: cover;
-color: #HEX; } }
 
 /* SCROLL BOXES */
  
