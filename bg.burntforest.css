@@ -52,17 +52,15 @@ The first one is for PC, the second is for mobile. You can also use an image in 
 via replacing #HEX with url('IMG LINK') center center fixed;
 BUT I recommend repeating patterns rather than full images. */
  
-@media screen and (min-width: 601px) { 
-body {
-background: url('https://cdn.imgchest.com/files/d6200d146f6d.jpg') center center fixed;
-background-size: cover;
-color: #db5d36; } }
 
-@media screen and (max-width: 600px){
 body {
-background: url('https://cdn.imgchest.com/files/d6200d146f6d.jpg') center center fixed;
-background-size: cover;
-color: #db5d36; } }
+	background: url(https://cdn.imgchest.com/files/d6200d146f6d.jpg) center center fixed;
+	background-size: cover;
+	font-family:'Lobster', cursive;
+	color: #db5d36;
+    font-weight:100;
+}
+
 
 
 /* SCROLL BOXES */
@@ -765,84 +763,6 @@ transition: 1s }
 overflow-y: auto;
 height: 250px; }
 
-
-/* MOBILE ONLY BOXES 
-- these will only display on mobile. use if you want a more simplified box for mobile.
-mobile box html should look like this
-<div class="mobilebox">text</div> 
-if you don't want mobile only boxes, delete everything from below this to above cave covers */
-
-.mobilebox {
-float: center;
-background: rgba(164,64,41,0.5) !important;
-border: 1px solid #HEX !important;
-border-radius: 0px !important;
-color: #HEX !important;
-margin: 10px;
-padding: 10px;
-float: center;
-height: 155px;
-width: 80%;
-overflow: auto;
-transition: 1s }
-
-@media only screen and (max-width: 991px) and (min-width: 768px) {
-
-		.Box1, .Box2, .Box3, .boxcontainer {
-			display: none !important;
-		display: block !important; }
-}
-
-@media only screen and (max-width: 1199px) and (min-width: 992px) {
-
-		.Box1, .Box2, .Box3, .boxcontainer {
-			display: none !important;
-		}
-
-	}
-
-	@media only screen and (max-width: 991px) and (min-width: 768px) {
-
-		.Box1, .Box2, .Box3, .boxcontainer {
-			display: none !important;
-		}
-
-	}
-
-	@media only screen and (max-width: 767px) {
-
-		.Box1, .Box2, .Box3, .boxcontainer {
-			display: none !important;
-		}
-}
-
-@media screen and (min-width: 1200px){
-
-		.mobilebox, .mobcontainer {
-			display: none !important;
-		}
-}
-
-.mobilebox, .mobcontainer {
-display: block !important; }
-.Box1, .Box2, .Box3, .boxcontainer  {
-display: none !important; }	}
-
-@media only screen and (max-width: 767px) {
-        .container.main .hidden-xs {
-            display: block !important;
-        }
-}
-
-@media only screen and (max-width: 991px) and (min-width: 768px) {
-    display: block !important;
-} 
-
-@media only screen and (min-width: 1200px) {
-        div.quote {
-            width: 790px;
-        }
-    }
 
 /* These are nice little QOL codes, credit to their creators!
 
